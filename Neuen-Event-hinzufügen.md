@@ -19,7 +19,7 @@ Schema:
 type: { Turnierformat, bsp: draft, sealed, commander, modern, special }
 date: { Datum mit Zeit, Format: "YYYY-MM-DD HH:MM:SS"}}
 title: { Eventtitel }
-address: { Adresse, bitte Formatierung aus Beispiel beachten! }
+location: { Name einer bereits erstellten Location }
 winner: { Hier kann man später den Bären eintragen. Diese Eigenschaft kann man aber weglassen. }
 ---
 { Beschreibung, in Markdown }
@@ -31,12 +31,7 @@ Beispiel:
 type: draft
 date: 2023-12-15 19:00:00
 title: "Lost Caverns of Ixalan Draft / Commander"
-address: >-
-  Rathauskeller\
-
-  Rathausstrasse 36\
-
-  4410 Liestal
+location: Rathauskeller
 ---
 
 Bitte über [WhatsApp-Gruppe](https://chat.whatsapp.com/HQ7IINFrZB63esDNRqsIUw) anmelden, damit der Event stattfinden kann.
@@ -61,3 +56,4 @@ Nun wird die Änderung automatisiert überprüft. Falls alles gut aussieht, kann
 
 ## Nützliche Links
 - [Markdown-Syntax](https://www.markdownguide.org/basic-syntax/) für Text-Formatierung
+- [Locations](https://github.com/mtgbl/mtgbl.github.io/tree/main/_locations)
