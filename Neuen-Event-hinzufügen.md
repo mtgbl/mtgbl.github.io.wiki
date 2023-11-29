@@ -59,5 +59,5 @@ Nun landet man im Dialog um einen neuen Pull Request zu erzeugen. Titel und Besc
 Nun wird die Änderung automatisiert überprüft. Falls alles gut aussieht, kann sie von jemanden mit den entsprechenden Rechten germerged werden, was bedeutet, dass die Änderung in der Hauptversion landet und automatisch als Webseite ausgerollt wird.
 
 
-# Nützliche Links
+## Nützliche Links
 - [Markdown-Syntax](https://www.markdownguide.org/basic-syntax/) für Text-Formatierung
