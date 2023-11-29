@@ -1,5 +1,3 @@
-# Neuen Event hinzufügen
-
 ## Neue Event-Datei erzeugen
 [Hier klicken](https://github.com/mtgbl/mtgbl.github.io/new/main/_events)
 
