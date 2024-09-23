@@ -38,7 +38,7 @@ Bitte über [WhatsApp-Gruppe](https://chat.whatsapp.com/HQ7IINFrZB63esDNRqsIUw) 
 ```
 
 ## Änderungen als Pull Request einreichen
-Wenn die Event-Datei einen Namen hat und mit den richtigen Daten befüllt ist, kann mann auf oben rechts "Commit changes..." klicken.
+Wenn die Event-Datei einen Namen hat und mit den richtigen Daten befüllt ist, kann man auf oben rechts "Commit changes..." klicken.
 
 <img width="164" alt="Screenshot 2023-11-29 at 10 03 44" src="https://github.com/mtgbl/mtgbl.github.io/assets/621371/fa67f633-3ce7-43e0-a6f8-18b286271759">
 
