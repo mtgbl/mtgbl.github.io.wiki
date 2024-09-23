@@ -31,7 +31,7 @@ Beispiel:
 type: draft
 date: 2023-12-15 19:00:00
 title: "Lost Caverns of Ixalan Draft / Commander"
-location: Rathauskeller
+location: Spielweltenfabrik
 ---
 
 Bitte über [WhatsApp-Gruppe](https://chat.whatsapp.com/HQ7IINFrZB63esDNRqsIUw) anmelden, damit der Event stattfinden kann.
