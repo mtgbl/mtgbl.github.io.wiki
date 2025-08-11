@@ -21,6 +21,10 @@ date: { Datum mit Zeit, Format: "YYYY-MM-DD HH:MM:SS"}}
 title: { Eventtitel }
 location: { Name einer bereits erstellten Location }
 winner: { Hier kann man später den Bären eintragen. Diese Eigenschaft kann man aber weglassen. }
+deck: { Link zum gewinner-Deck, optional }
+players:
+  draft: { Anzahl Draft/Sealed-Spieler }
+  commander: { Anzahl Commander-Spieler }
 ---
 { Beschreibung, in Markdown }
 ```
@@ -32,10 +36,15 @@ type: draft
 date: 2023-12-15 19:00:00
 title: "Lost Caverns of Ixalan Draft / Commander"
 location: Spielweltenfabrik
+players:
+  draft: 0
+  commander: 0
 ---
 
 Bitte über [WhatsApp-Gruppe](https://chat.whatsapp.com/HQ7IINFrZB63esDNRqsIUw) anmelden, damit der Event stattfinden kann.
 ```
+
+`winner`und `deck` werden nach dem Turnier hinzugefügt.
 
 ## Änderungen als Pull Request einreichen
 Wenn die Event-Datei einen Namen hat und mit den richtigen Daten befüllt ist, kann man auf oben rechts "Commit changes..." klicken.
