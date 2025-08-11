@@ -4,8 +4,8 @@
 <img width="913" alt="Screenshot 2024-09-23 at 15 32 52" src="https://github.com/user-attachments/assets/eb5ff6bc-2636-4c4b-9b0a-854ae59a7ca9">
 
 
-## Turniersieger eintragen
-Dazu muss im Daten-Kopf der Gewinner-Eintrag hinzugefügt werden:
+## Turnierresultate eintragen
+Für die Teilnehmerzahl stehen Platzhalter im Daten-Kopf bereit, Gewinner und Deck müssen "von Hand" hinzugefügt werden:
 
 Vorher:
 ```markdown
@@ -14,6 +14,9 @@ type: draft
 date: 2023-12-15 19:00:00
 title: "Lost Caverns of Ixalan Draft / Commander"
 location: Spielweltenfabrik
+players:
+  draft: 0
+  commander: 0
 ---
 ```
 
@@ -25,6 +28,10 @@ date: 2023-12-15 19:00:00
 title: "Lost Caverns of Ixalan Draft / Commander"
 location: Spielweltenfabrik
 winner: Fbtlhp
+deck: https://moxfield.com/decks/YtKjLcCSMkCXv-Pt_ZmZsw
+players:
+  draft: 8
+  commander: 4
 ---
 ```
 
